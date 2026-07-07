@@ -1,0 +1,49 @@
+﻿# Entornos virtuales
+.venv/
+.venv_ai/
+.venv_convert/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.local
+
+# Datasets pesados
+dataset_raw/
+dataset_original/
+dataset_teachable/
+datasets/
+data/raw/
+data/original/
+
+# Modelos pesados intermedios
+saved_model_agro/
+modelo_entrenado/
+checkpoints/
+runs/
+
+# TensorFlow / Keras grandes
+*.h5
+*.keras
+*.pb
+*.tflite
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

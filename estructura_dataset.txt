@@ -1,0 +1,10 @@
+dataset_raw/
+├── palta_buena/
+├── palta_mala/
+├── mango_bueno/
+├── mango_mala/
+├── jengibre_bueno/
+├── jengibre_malo/
+├── curcuma_buena/
+├── curcuma_mala/
+└── no_reconocido/
