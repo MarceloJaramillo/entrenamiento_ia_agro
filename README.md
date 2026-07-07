@@ -63,10 +63,4 @@ VITE_MIN_MODEL_CONFIDENCE=0.72
 VITE_API_URL=http://localhost:4000
 ```
 
-## Importante
 
-La clase `no_reconocido` es obligatoria. Ahí debes poner mandarina, naranja, manzana,
-plátano, botella, mano, mesa, fondo vacío, tomate, limón, etc.
-
-Si no entrenas `no_reconocido`, el modelo intentará clasificar cualquier cosa como palta,
-mango, jengibre o cúrcuma.
